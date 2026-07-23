@@ -1,0 +1,21 @@
+{
+  "id": "github-docs-operations",
+  "name": "GitHub Docs Operations",
+  "version": "0.1.0",
+  "description": "Read-only public GitHub and site evidence for XTSoftwareLabs/neatcontext-doc.",
+  "publisher": "XT Software Labs LLC",
+  "connection": {
+    "kind": "none"
+  },
+  "mcpServer": {
+    "transport": "stdio",
+    "command": "node",
+    "args": [
+      "./server.cjs"
+    ],
+    "requiresConnection": false
+  },
+  "allowed_profiles": [
+    "neatcontext-documentation-operations"
+  ]
+}
